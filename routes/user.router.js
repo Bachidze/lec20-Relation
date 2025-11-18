@@ -7,7 +7,7 @@ const userRouter = Router()
 
 
 userRouter.get("/",async(req,res) => {
-    const findAllUser = await usersModel.find().select("-password")
+    const findAllUser = await usersModel.find().populate("posts")
     res.json({message:"user finded successfully", data:findAllUser})
 })
 

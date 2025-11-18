@@ -11,7 +11,7 @@ const userSchema = new mongoose.Schema({
         type:String
     },
 
-    posts:{type:[mongoose.Schema.Types.ObjectId],ref:"posts",default:[]}
+    posts:{type:[mongoose.Schema.Types.ObjectId],ref:"post",default:[]}
 
 },
 {

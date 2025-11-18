@@ -4,9 +4,10 @@ const userRouter = require("./routes/user.router")
 const authRouter = require("./auth/auth.router")
 const postsRouter = require("./routes/posts.router")
 const isAuth = require("./middlewares/isAuth.middleware")
-
+const cors= require("cors")
 const app = express()
 app.use(express.json())
+app.use(cors())
 connectTOMongoDB()
 
 app.use("/users",userRouter)
